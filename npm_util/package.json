@@ -27,6 +27,6 @@
     },
     "dependencies": {
         "jsonc-parser": ">= 0.0.1",
-        "jsrsasign": "npm:@unabandoned/jsrsasign@^11.1.6"
+        "jsrsasign": "npm:@unabandoned/jsrsasign@^12.0.0"
     }
 }
